@@ -1,4 +1,4 @@
-# Welcome to the **EAPL Project** wiki!
+Welcome to the **EAPL Project** wiki!
 
 # 2018 list
 
