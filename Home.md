@@ -1,4 +1,4 @@
-Welcome to the **EAPL Project** wiki!
+Welcome to the **[EAPL](http://eapl.yonsei.ac.kr/){: target="_blank"} Project** wiki!
 
 ## 2018 list
 
